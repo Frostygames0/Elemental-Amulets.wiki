@@ -1,3 +1,3 @@
 # Welcome to the **Elemental Amulets** 
-It’s empty cuz Idk what to write here 😛 
+This wiki is meant for custom content creation(addons, etc.)
 
