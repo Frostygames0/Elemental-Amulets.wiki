@@ -10,6 +10,9 @@ create folder named “recipes”.
 All custom recipes will reside here!
 ## Recipe Syntax
 It’s pretty simple! Here is one example:
+
+***
+
     {
       "type": "elementalamulets:elemental_combination",
       "elemental": {
@@ -28,6 +31,8 @@ It’s pretty simple! Here is one example:
         "nbt": "{\"elementalamulets:tier\":1}"
       }
     }
+
+***
 
 Explanation of keys:
 * type - a type of recipe, e.g: “minecraft:crafting” for crafting table
