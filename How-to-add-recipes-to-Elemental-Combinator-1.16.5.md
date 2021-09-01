@@ -10,44 +10,23 @@ create folder named “recipes”.
 All custom recipes will reside here!
 ## Recipe Syntax
     {
-  "type": "elementalamulets:elemental_combination",
-  "elemental": {
-    "item": "elementalamulets:air_amulet",
-    "tier": 1
-  },
-  "ingredients": [
-    {
-      "item": "minecraft:slime_ball"
-    },
-    {
-      "item": "minecraft:slime_ball"
-    },
-    {
-      "item": "minecraft:rabbit_foot"
-    },
-    {
-      "item": "minecraft:slime_ball"
-    },
-    {
-      "item": "minecraft:slime_ball"
-    },
-    {
-      "item": "minecraft:slime_ball"
-    },
-    {
-      "item": "minecraft:rabbit_foot"
-    },
-    {
-      "item": "minecraft:slime_ball"
+      "type": "elementalamulets:elemental_combination",
+      "elemental": {
+        "item": "elementalamulets:air_amulet",
+        "tier": 1
+      },
+      "ingredients": [
+        {
+          "item": "minecraft:slime_ball"
+        }
+      ],
+      "combination_time": 350,
+      "tag_transfer": true,
+      "result": {
+        "item": "elementalamulets:jump_amulet",
+        "nbt": "{\"elementalamulets:tier\":1}"
+      }
     }
-  ],
-  "combination_time": 350,
-  "tag_transfer": true,
-  "result": {
-    "item": "elementalamulets:jump_amulet",
-    "nbt": "{\"elementalamulets:tier\":1}"
-  }
-}
 
 
 
