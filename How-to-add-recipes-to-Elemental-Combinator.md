@@ -34,7 +34,7 @@ It’s pretty simple! Here is one example:
 
 ***
 
-Explanation of keys:
+### Explanation of keys:
 * type - a type of recipe, e.g: “minecraft:crafting” for crafting table
 * elemental - an item in central slot of combinator, you can also put tier of item if it’s an amulet.
 * ingredients - a list that consists of “ingredients”, you can also put tag as ingredient.
