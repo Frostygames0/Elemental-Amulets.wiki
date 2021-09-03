@@ -45,5 +45,7 @@ It’s pretty simple! Here is one example:
 Mod’s recipe system is same as vanilla one, so if you don’t understand something, you can use this link:
 [https://minecraft.fandom.com/wiki/Recipe](https://minecraft.fandom.com/wiki/Recipe)
 
+Also here is a link for examples for Elemental Combination: [https://github.com/Frostygames0/Elemental-Amulets/tree/master/src/generated/resources/data/elementalamulets/recipes]
+(https://github.com/Frostygames0/Elemental-Amulets/tree/master/src/generated/resources/data/elementalamulets/recipes)
 
 
